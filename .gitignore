@@ -1,0 +1,9 @@
+# Visual Studio generated files
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Build outputs and compiler intermediates
+x64/
+HauntedMansion/x64/

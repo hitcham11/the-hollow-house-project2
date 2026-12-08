@@ -1,0 +1,29 @@
+PROJECT VIDEO NOTES — THE HOLLOW HOUSE
+
+Replace the student-name placeholders before recording. Keep the final recording between 2 and 5 minutes. Show the game while explaining it, and use the university logo on the opening card.
+
+OPENING CARD (about 10 seconds)
+German University in Cairo
+DMET502 — Computer Graphics — Fall 2026
+Project 2: The Hollow House
+Students: [Student 1], [Student 2], [Student 3]
+
+VOICEOVER WALKTHROUGH
+
+Hello, we are [student names]. This is The Hollow House, our 3D world navigation project. The player explores a haunted mansion and can move between two rooms: a library and an old boiler room. The aim was to build a small world in OpenGL where the player can explore, inspect objects, and change how the scene looks.
+
+W, A, S, and D move the player. The arrow keys turn and tilt the view. Tab switches rooms at any time, so the player is free to explore in either order. V switches between the first-person and third-person camera. The buttons along the top choose top, front, side, and perspective views. The number keys 1 to 4 do the same thing.
+
+There are eight different OBJ props in each room, plus the player model. Each one is loaded from a model file, given its own model transform, and drawn with its own texture. In the library, the player can inspect the bookcase and reading table. In the boiler room, the boiler and gear stand can be inspected. Walk near one, face it, and press E. The camera moves closer while the object animates, then returns to the normal view.
+
+The vertex shader transforms each model's positions and normals. The fragment shader samples the object texture and combines ambient, diffuse, and specular lighting. The scene uses a directional light, a moving point light, and a spotlight that follows the camera. Press H to enable horror mode. The camera shakes, the lights flicker and change color, and selected objects animate slowly.
+
+We used the course OpenGL starter with GLFW and GLAD, along with the 3D transformation and lighting ideas from the lectures and lab notes. Thank you for watching our project demonstration.
+
+RECORDING CHECKLIST
+- Show the opening card and all student names.
+- Show both rooms and switch rooms with Tab.
+- Demonstrate moving, looking around, and the four camera views.
+- Walk up to an inspectable object, face it, press E, and show the camera return.
+- Show the light changes and horror mode with H.
+- End with a short thank-you card.
